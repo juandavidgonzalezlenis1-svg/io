@@ -2,59 +2,23 @@
 
 Preguntas de comprension
 ```
+PREGUNTA 1 que hace glob.glob()?: 
+busca y devuelve una lista con las rutas de archivos y directorios que coinciden con un patrón específico utilizando comodines al estilo de Unix
 
-## Texto
-```
-**PREGUNTA 1 que hace glob.glob()?**
-**
-```
+PREGUNTA 2: que hace pd.concat()? por que se ejecuta dos veces?:
+pd.concat() es una función de Pandas que sirve para unir dos o más DataFrames.
+pd.concat() une varios DataFrames. Se ejecuta dos veces porque aparece dos veces en el código.
 
-## Listas
-```
-- Elemento 1
-- Elemento 2
-```
+PREGUNTA 3: que hace enumerate()?:
+enumerate() sirve para obtener el índice y el elemento al mismo tiempo. Aquí se necesita para saber en qué posición está cada archivo de la lista.
 
-## Listas numeradas
-```
-1. Primer paso
-2. Segundo paso
-```
+PREGUNTA 4: que hace drop_duplicates()? que hace fillna()?:
+drop_duplicates() elimina los datos repetidos.
+fillna() reemplaza los valores vacíos o faltantes.
 
-## Bloques de código
-Para comandos o código, usa 3 comillas invertidas:
-\`\`\`
-pip install pandas
-\`\`\`
+PREGUNTA 5: que hace groupby()? cual es la diferencia entre el 
+ grafico de barras y el de torta, cuando usar cada uno?:
+ groupby() agrupa los datos según una columna.
+Gráfico de barras: sirve para comparar cantidades entre categorías.
+Gráfico de torta: sirve para mostrar porcentajes o participación de un total.
 
-## Tabla simple
-```
-| Columna 1 | Columna 2 |
-|-----------|-----------|
-| Dato 1    | Dato 2    |
-```
-
-Ejemplo aplicado — tabla de resultados:
-```
-| Categoría   | Total ventas |
-|-------------|--------------|
-| Electrónica | $3,361,610   |
-| Ropa        | $2,687,020   |
-```
-
-## Enlaces
-```
-[Texto del enlace](https://ejemplo.com)
-```
-
-## Emojis útiles para tu README (opcional)
-```
-🚀 Funcionalidades      📋 Descripción
-⚙️ Instalación          🐍 Tecnologías
-📝 Cómo usar            ✅ Completado
-🔧 Herramientas         💡 Notas
-```
-
-En Windows, para insertar cualquier emoji: presiona `Windows + .` 
-(punto) o `Windows + ;` (punto y coma), y se abre un panel para 
-buscar y elegir el que quieras.
